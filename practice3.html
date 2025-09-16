@@ -1,0 +1,27 @@
+<html>
+    <header>
+        Lab Three Practice Three <br>
+    </header>
+
+    <body>
+        First Password: <input type = "text", id = "psswd1", value = ''><br>
+        Second Password: <input tpye = "text", id = "psswd2", value = ''><br>
+        <button onclick = "checkPassword()">Check passwords.</button>
+    </body>
+
+    <script>
+        function checkPassword(){
+            var psswd1 = document.getElementById("psswd1").value;
+            var psswd2 = document.getElementById("psswd2").value;
+            if (psswd1.length < 8 || psswd2.length < 8){
+                window.alert("Password must be at least 8 characters in length.");
+            }
+            else if (psswd1 == psswd2){
+                window.alert("Passwords match");
+            }
+            else{
+                window.alert("Passwords do not match");
+            }
+        }
+    </script>
+</html>
